@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-agri-50 text-slate-900 transition-colors duration-300 dark:bg-dark-bg dark:text-slate-100;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 dark:bg-dark-card/70 dark:border-dark-border/50;
+  }
+}
